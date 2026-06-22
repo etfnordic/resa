@@ -1,0 +1,14 @@
+{
+  "name": "friresans",
+  "version": "1.0.0",
+  "description": "Kollektivtrafik utan förhandsbokning – hela Sverige",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "secret": "wrangler secret put RESROBOT_KEY"
+  },
+  "devDependencies": {
+    "wrangler": "^4.103.0"
+  }
+}

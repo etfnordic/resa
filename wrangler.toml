@@ -1,0 +1,18 @@
+name            = "friresans"
+main            = "src/worker.js"
+compatibility_date = "2025-01-01"
+
+# Declare that RESROBOT_KEY must be set as a secret before deploying
+# Set it with: wrangler secret put RESROBOT_KEY
+[secrets]
+required = ["RESROBOT_KEY"]
+
+# Serve the public/ folder as static assets
+[assets]
+directory = "./public"
+binding   = "ASSETS"
+
+# Optional: KV cache to reduce ResRobot API calls (uncomment after creating namespace)
+# [[kv_namespaces]]
+# binding = "CACHE"
+# id      = "YOUR_KV_NAMESPACE_ID"

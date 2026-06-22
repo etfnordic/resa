@@ -1,0 +1,8 @@
+# Local development secrets – DO NOT COMMIT THIS FILE (it is in .gitignore)
+# Copy this file to .dev.vars and fill in your key:
+#   cp .dev.vars.example .dev.vars
+#
+# Get a free key at https://www.trafiklab.se
+# Project → Add API → ResRobot Reseplanerare v2.1 → Hämta nyckel
+
+RESROBOT_KEY=paste-your-key-here
